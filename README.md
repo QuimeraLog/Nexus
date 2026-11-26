@@ -92,9 +92,9 @@
 - [x] Elaboração do backlog e atualização do 5W2H.
 - [x] Finalizar filtragem da RAIS.
 - [x] Iniciar protótipo da visualização Power BI.
-- [ ] Levantamento das oportunidades profissionais e setores.
-- [ ] Mapeamento regional das rotas e do ecossistema.
-- [ ] Mapeamento dos centros acadêmicos e empresariais.
+- [x] Levantamento das oportunidades profissionais e setores.
+- [x] Mapeamento regional das rotas e do ecossistema.
+- [x] Mapeamento dos centros acadêmicos e empresariais.
 - [x] Documentar.
 - [x] Atualizar o GitHub.
 - [x] Apresentar MVP.
@@ -136,8 +136,8 @@
 Sprint | Previsão | Status| Histórico|
 |------|--------|------|--------|
 |Kick Off | 27/08/2026 | Concluído ✅ | [Requisitos do Cliente](https://github.com/luizignacio3452/QuimeraLog/blob/main/Docs/Requisitos%20de%20Cliente%20-%20CADI.pdf) | 
-|Entrega do vídeo | 03/09/2026 | Concluído ✅| [Assistir vídeo]() | 
+|Entrega do vídeo | 03/09/2026 | Concluído ✅| [Assistir vídeo](https://youtu.be/bQS50VJSLUc?si=HNlTYP3cK1T9WadO) | 
 |Sprint 01|  01/10/2026 | Concluído ✅|[MVP](MVP/Sprint1.md) | 
 |Sprint 02| 29/10/2026 | Concluído ✅|[MVP](MVP/Sprint2.md) | 
-|Sprint 03| 26/11/2026 | A Fazer 🗒️|[MVP]()  | 
+|Sprint 03| 26/11/2026 | Concluído ✅|[MVP]()  | 
 |Feira de Soluções| 03/12/2026 | A Fazer 🗒️| [Ver Relatório Final]() | 

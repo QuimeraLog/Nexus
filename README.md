@@ -155,4 +155,4 @@ Sprint | Previsão | Status| Histórico|
 |Sprint 01|  01/10/2026 | Concluído ✅|[MVP](MVP/Sprint1.md) | 
 |Sprint 02| 29/10/2026 | Concluído ✅|[MVP](MVP/Sprint2.md) | 
 |Sprint 03| 26/11/2026 | Concluído ✅|[MVP](MVP/Sprint3.md)  | 
-|Feira de Soluções| 03/12/2026 | A Fazer 🗒️| [Ver Relatório Final]() | 
+|Feira de Soluções| 03/12/2026 | Em Andamento ⚙️|[Ver Relatório Final](https://github.com/QuimeraLog/Nexus/blob/main/Docs/Relat%C3%B3rio%20Final%20-%20Quimera%20Log%20API.docx)| 

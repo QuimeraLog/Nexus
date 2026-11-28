@@ -68,9 +68,10 @@
 |------|------------|------------|------------|--------|
 | 1    | Alta       | Como tomador de decisão de politicas públicas, preciso de um dashboard finalizado, para vizualizar os resultados da pesquisa e ter acesso as informações sobre o ecossistema de São José dos Campos.  | 5h          | 3    |
 | 2    | Alta       | Como tomador de decisão de politicas públicas, qual a relação entre os setores industriais presentes e o desenvolvimento tecnológico regional no quesito inovação (PIT e as Empresas) | 6h          | 3    |
-| 3    | Média      | Como gestor do SIDE, preciso do levantamento das empresas de transportes que atuam na região, para análise de seus segmentos e setores. | 4h          | 3    |
-| 4    | Baixa      | Como tomador de decisões do SIDE, preciso visualizar a popularidade do PIT e de outros centros tecnológicos de São José dos Campos. | 4h          | 3    |
-| 5    | Alta      | Como tomador de decisão de politicas públicas, quais oportunidades disponíveis no mercado de trabalho e em quais setores e empresas estão essas vagas e os salários ofertados. | 6h          | 3    |
+| 3    | Alta      | Como tomador de decisão de politicas públicas, quais oportunidades disponíveis no mercado de trabalho e em quais setores e empresas estão essas vagas e os salários ofertados. | 6h          | 3    |
+| 4    | Média      | Como gestor do SIDE, preciso do levantamento das empresas de transportes que atuam na região, para análise de seus segmentos e setores. | 4h          | 3    |
+| 5    | Baixa      | Como tomador de decisões do SIDE, preciso visualizar a popularidade do PIT e de outros centros tecnológicos de São José dos Campos. | 4h          | 3    |
+
 
     
 # Burndown:
@@ -95,6 +96,20 @@
 - [x] Levantamento das oportunidades profissionais e setores.
 - [x] Mapeamento regional das rotas e do ecossistema.
 - [x] Mapeamento dos centros acadêmicos e empresariais.
+- [x] Documentar.
+- [x] Atualizar o GitHub.
+- [x] Apresentar MVP.
+
+## Sprint 3. Conclusão
+
+- [x] Mapeamento dos macroprocessos.
+- [x] Mapeamento de rotas e vias.
+- [x] Análise da evolução setorial.
+- [x] Levantamento de fontes.
+- [x] Levantamento das oportunidades profissionais e setores.
+- [x] Análise de escolaridade e interesses.
+- [x] Mapeamento dos centros acadêmicos e empresariais.
+- [x] Mapeamento PIT/FATEC.
 - [x] Documentar.
 - [x] Atualizar o GitHub.
 - [x] Apresentar MVP.
@@ -139,5 +154,5 @@ Sprint | Previsão | Status| Histórico|
 |Entrega do vídeo | 03/09/2026 | Concluído ✅| [Assistir vídeo](https://youtu.be/bQS50VJSLUc?si=HNlTYP3cK1T9WadO) | 
 |Sprint 01|  01/10/2026 | Concluído ✅|[MVP](MVP/Sprint1.md) | 
 |Sprint 02| 29/10/2026 | Concluído ✅|[MVP](MVP/Sprint2.md) | 
-|Sprint 03| 26/11/2026 | Concluído ✅|[MVP]()  | 
+|Sprint 03| 26/11/2026 | Concluído ✅|[MVP](MVP/Sprint3.md)  | 
 |Feira de Soluções| 03/12/2026 | A Fazer 🗒️| [Ver Relatório Final]() | 

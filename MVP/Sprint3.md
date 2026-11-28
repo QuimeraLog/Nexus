@@ -133,6 +133,9 @@ Não faz parte do escopo a implementação de uma plataforma com atualização a
 
 **Acessos ao produto**
 
-- Repositório GitHub: https://github.com/QuimeraLog/Nexus
-- Documentação do projeto: https://github.com/QuimeraLog/Nexus/tree/main/Docs
+- Repositório GitHub: [Clique Aqui ](https://github.com/QuimeraLog/Nexus)
+- Documentação do projeto: [Clique Aqui](https://github.com/QuimeraLog/Nexus/tree/main/Docs)
 - Dashboard do Power BI: [Clique aqui](https://app.powerbi.com/view?r=eyJrIjoiNzlmMTk5YzQtODc0NS00ZmQzLTk4NGUtOWUyNGJlNTc1MmRjIiwidCI6ImVhYmU2NGM1LTY4ZjUtNGE3Ni04MzAxLTk1NzdhNjc5ZTQ0OSIsImMiOjR9)
+- Vídeo da Solução final Quimera Log: [Clique Aqui](https://youtu.be/wL0D_vKoez0?si=TTFE6Mzz71s4sEGe)
+- Avaliação PACER do grupo: [Clique Aqui
+](https://github.com/QuimeraLog/Nexus/blob/main/Docs/PACER%20-%20Sprint%203%20-%20Quimera%20Log.docx)
